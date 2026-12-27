@@ -1,0 +1,1093 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  @apply m-0 bg-royal;
+}
+
+.bs {
+  @apply bg-royal text-cream;
+  container-type: inline-size;
+  font:
+    16px Arial,
+    sans-serif;
+  --o: #faefd9;
+  --p: 6cqw;
+}
+.bs * {
+  box-sizing: border-box;
+}
+.bs :is(h1, h2, h3, p) {
+  margin: 0;
+}
+.bs button,
+.bs input,
+.bs select,
+.bs textarea {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.bs button {
+  @apply cursor-pointer font-semibold;
+  padding: 0;
+}
+.bs button:hover {
+  color: var(--o);
+}
+.bs .cta {
+  @apply inline-flex items-center justify-between gap-6 text-royal;
+  background: var(--o);
+  padding: 17px 22px;
+  font-size: 15px;
+}
+.bs .cta:hover {
+  background: #fff7e8;
+  color: black;
+}
+.bs .row {
+  @apply flex justify-between items-center;
+  gap: 22px;
+}
+.bs .wrap {
+  @apply m-auto;
+  max-width: 1560px;
+  padding: 84px var(--p);
+}
+.bs header.wrap,
+.bs footer.wrap {
+  padding-block: 23px;
+}
+.bs header {
+  @apply relative;
+  border-bottom: 1px solid #45516c;
+  z-index: 2;
+}
+.bs .logo {
+  @apply flex items-center gap-3;
+  font-size: 24px;
+  letter-spacing: -1px;
+}
+.bs a.logo {
+  width: clamp(166px, 19cqw, 224px);
+  flex-shrink: 0;
+}
+.bs header.wrap,
+.bs footer.wrap {
+  padding-block: 12px;
+}
+.bs nav {
+  @apply flex;
+  gap: 3cqw;
+  font-size: 14px;
+}
+.bs .menu {
+  @apply hidden;
+}
+.bs .layoutGrid {
+  @apply grid items-center;
+  grid-template-columns: 1fr 1fr;
+  gap: 5%;
+}
+.bs .hero {
+  gap: 0;
+  padding-block: 5cqw;
+  background: radial-gradient(ellipse at 80% 55%, #1739ad, transparent 48%);
+}
+.bs small {
+  @apply block;
+  font: 600 13px monospace;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--o);
+  margin-bottom: 25px;
+}
+.bs small:before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 3px;
+  background: var(--o);
+  vertical-align: middle;
+  margin-right: 12px;
+}
+.bs h1,
+.bs h2 {
+  @apply font-semibold;
+  letter-spacing: -0.065em;
+  line-height: 0.98;
+  text-wrap: balance;
+}
+.bs h1 {
+  font-size: min(6.55cqw, 102px);
+}
+.bs h2 {
+  font-size: min(4.6cqw, 72px);
+}
+.bs p {
+  line-height: 1.55;
+  max-width: 47ch;
+  color: #f0f3ff;
+  font-size: 18px;
+  margin: 22px 0 30px;
+}
+.bs .paper {
+  @apply bg-beige text-royal;
+}
+.bs .paper p {
+  color: #45516c;
+}
+.bs .paper small {
+  color: #1a3fb9;
+}
+.bs .start {
+  @apply items-start;
+}
+.bs details {
+  border-top: 1px solid #c4c7d0;
+}
+.bs summary {
+  @apply cursor-pointer font-bold;
+  list-style: none;
+  padding: 22px 0;
+  font-size: clamp(21px, 2cqw, 32px);
+  letter-spacing: -0.04em;
+}
+.bs summary:after {
+  content: "+";
+  float: right;
+}
+.bs details[open] summary:after {
+  content: "−";
+  color: #1a3fb9;
+}
+.bs details p {
+  margin: 0 0 16px;
+}
+.bs details button {
+  margin-bottom: 26px;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.bs .steps {
+  @apply grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+  margin-top: 52px;
+}
+.bs article {
+  border-top: 1px solid #45516c;
+  padding-top: 26px;
+}
+.bs h3 {
+  font-size: 26px;
+  letter-spacing: -1px;
+}
+.bs article p {
+  margin-bottom: 0;
+}
+.bs form {
+  @apply grid;
+  gap: 18px;
+}
+.bs label {
+  @apply font-bold grid gap-2;
+  font-size: 14px;
+}
+.bs :is(input, textarea, select) {
+  @apply w-full;
+  background: white;
+  min-width: 0;
+  padding: 15px;
+  font: 16px Arial;
+  border: 1px solid #c4c7d0;
+}
+.bs textarea {
+  resize: vertical;
+}
+.bs .hint {
+  font: 14px/1.5 Arial;
+  margin: 0;
+}
+.bs footer {
+  font-size: 14px;
+}
+.bs .photo {
+  background-size: 207% 310.5%;
+  aspect-ratio: 1.5;
+  background-repeat: no-repeat;
+  background-color: #1739ad;
+}
+.bs .hero .photo {
+  width: 105%;
+  margin-left: 1%;
+  box-shadow: -8px 8px 0 #faefd9;
+}
+.bs .cards {
+  @apply grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 42px 24px;
+  margin-top: 40px;
+}
+.bs .service {
+  @apply flex flex-col items-start;
+}
+.bs .service .photo {
+  @apply w-full;
+  margin-bottom: 24px;
+}
+.bs .service p {
+  margin: 12px 0 20px;
+  font-size: 16px;
+}
+.bs .service button {
+  margin-top: auto;
+  padding: 8px 0;
+  border-bottom: 2px solid #faefd9;
+}
+.bs .help {
+  @apply flex flex-col items-start justify-center;
+  background: #1739ad;
+  color: white;
+  padding: 32px;
+}
+.bs .help p {
+  color: #f0f3ff;
+}
+.bs .help small {
+  color: #faefd9;
+}
+@container (max-width:990px) {
+  .bs .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@container (max-width:700px) {
+  .bs .cards {
+    grid-template-columns: 1fr;
+  }
+  .bs .hero .photo {
+    width: 98%;
+    margin: 12px 0 26px 2%;
+  }
+}
+@container (max-width:990px) {
+  .bs .menu {
+    @apply block;
+  }
+  .bs nav {
+    @apply hidden;
+  }
+  .bs nav.open {
+    @apply grid absolute w-full;
+    top: 100%;
+    left: 0;
+    background: #1739ad;
+    padding: 28px;
+    gap: 26px;
+  }
+  .bs nav button {
+    @apply text-left;
+  }
+  .bs .hero {
+    padding-block: 60px;
+  }
+  .bs p {
+    font-size: 16px;
+  }
+  .bs .wrap:not(.hero) h2 {
+    font-size: 5.2cqw;
+  }
+}
+@container (max-width:700px) {
+  .bs .layoutGrid,
+  .bs .steps {
+    grid-template-columns: 100%;
+    gap: 36px;
+  }
+  .bs .wrap {
+    padding-block: 54px;
+  }
+  .bs .hero {
+    padding-bottom: 22px;
+    gap: 20px;
+  }
+  .bs h1 {
+    font-size: 12.7cqw;
+  }
+  .bs .wrap:not(.hero) h2 {
+    font-size: 10cqw;
+  }
+  .bs header .cta {
+    @apply hidden;
+  }
+  .bs .logo {
+    font-size: 21px;
+  }
+  .bs footer.row {
+    @apply flex-wrap;
+  }
+  .bs small {
+    font-size: 11px;
+  }
+  .bs .steps {
+    margin-top: 36px;
+  }
+  .bs .hero svg {
+    max-height: 380px;
+  }
+}
+.bs .demo {
+  @apply rounded-xl overflow-hidden;
+  width: 96%;
+  margin-left: auto;
+  background: #1739ad;
+  border: 1px solid #45516c;
+  box-shadow: 0 24px 50px #0004;
+}
+.bs .visual {
+  @apply relative;
+}
+.bs .visual canvas,
+.bs .visual .photo {
+  @apply block w-full;
+  margin: 0;
+  box-shadow: none;
+  aspect-ratio: 1.5;
+}
+.bs .visual span {
+  @apply absolute;
+  top: 14px;
+  left: 14px;
+  font: 11px monospace;
+  letter-spacing: 1px;
+  padding: 8px 10px;
+  background: #0a131be0;
+  color: white;
+  border-left: 3px solid var(--o);
+}
+.bs .tools,
+.bs .actions,
+.bs .service h3,
+.bs article small {
+  @apply flex items-center gap-3;
+}
+.bs .tools {
+  justify-content: space-evenly;
+  padding: 9px 4px;
+  gap: 0;
+  font-size: 14px;
+}
+.bs .tools button {
+  padding: 11px 10px;
+  border-radius: 6px;
+}
+.bs .tools button[aria-pressed="true"] {
+  @apply text-royal;
+  background: var(--o);
+}
+.bs .actions {
+  @apply flex-wrap;
+  gap: 22px;
+  font-size: 14px;
+}
+.bs .service svg {
+  color: #1a3fb9;
+  flex-shrink: 0;
+}
+.bs article small:before {
+  @apply hidden;
+}
+.bs .service .photo {
+  @apply rounded-lg;
+  transition: background-size 0.5s;
+}
+.bs .service:hover .photo {
+  background-size: 218% 327%;
+}
+.bs .service button:hover {
+  color: #1a3fb9;
+}
+.bs .cta {
+  border-radius: 5px;
+}
+.bs button {
+  transition:
+    color 0.2s,
+    background 0.2s;
+}
+.bs .help {
+  @apply rounded-lg;
+}
+.bs .hero h1 {
+  font-size: min(6.35cqw, 99px);
+}
+@container (max-width:990px) {
+  .bs .tools {
+    font-size: 12px;
+  }
+  .bs .tools button {
+    padding: 10px 6px;
+  }
+  .bs .actions {
+    gap: 14px;
+  }
+}
+@container (max-width:700px) {
+  .bs .demo {
+    @apply w-full;
+    margin: 14px 0 22px;
+  }
+  .bs .hero h1 {
+    font-size: 12.5cqw;
+  }
+  .bs .actions {
+    font-size: 13px;
+  }
+  .bs .actions .cta {
+    gap: 10px;
+    padding: 16px 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bs * {
+    transition: none !important;
+  }
+}
+.bs .hero h1 {
+  font-size: min(4.25cqw, 68px);
+  line-height: 1.04;
+}
+.bs .hero > div:first-child {
+  padding-right: 5%;
+}
+.bs .dial {
+  @apply font-bold;
+  font-size: 15px;
+  color: #faefd9;
+  text-decoration: none;
+}
+.bs .dial:hover {
+  text-decoration: underline;
+}
+.bs .metrics {
+  @apply grid text-center;
+  grid-template-columns: repeat(3, 1fr);
+  padding-block: 30px;
+  border-top: 1px solid #45516c;
+  color: #f0f3ff;
+}
+.bs .metrics b {
+  @apply block;
+  font-size: clamp(26px, 3cqw, 48px);
+  color: white;
+  margin-bottom: 6px;
+}
+.bs .four {
+  @apply grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+.bs .scope {
+  @apply text-royal flex items-start flex-col;
+  padding: clamp(22px, 3cqw, 48px);
+  background: white;
+  border-radius: 10px;
+}
+.bs .scope h3 {
+  @apply flex items-center;
+  gap: 14px;
+}
+.bs .scope svg {
+  color: #1a3fb9;
+  flex-shrink: 0;
+}
+.bs .scope p,
+.bs .contract p {
+  font-size: 16px;
+  margin: 16px 0;
+  color: #45516c;
+}
+.bs .scope ul {
+  @apply w-full;
+  padding: 15px 0 0 19px;
+  border-top: 1px solid #c4c7d0;
+  margin: 0 0 22px;
+  line-height: 1.55;
+}
+.bs .scope li {
+  margin-bottom: 6px;
+}
+.bs .scope li::marker {
+  color: #1a3fb9;
+}
+.bs .scope button,
+.bs .contract button {
+  margin-top: auto;
+  border-bottom: 2px solid #1a3fb9;
+  padding-bottom: 6px;
+}
+.bs .contract {
+  padding: 34px 0;
+  border-bottom: 1px solid #c4c7d0;
+  margin-bottom: 50px;
+}
+.bs .contract p {
+  max-width: 80ch;
+}
+@container (max-width:700px) {
+  .bs .hero h1 {
+    font-size: 9.4cqw;
+  }
+  .bs .four {
+    grid-template-columns: 1fr;
+  }
+  .bs header .dial {
+    @apply hidden;
+  }
+  .bs .metrics {
+    font-size: 12px;
+    gap: 10px;
+  }
+  .bs .hero > div:first-child {
+    padding: 0;
+  }
+  .bs .hero small {
+    line-height: 1.6;
+  }
+  .bs .scope h3 {
+    font-size: 22px;
+  }
+}
+
+.bs .guide {
+  @apply w-full;
+  margin: 0 0 22px;
+  border-block: 1px solid #c4c7d0;
+}
+.bs .guide summary {
+  font-size: 16px;
+  letter-spacing: -0.02em;
+  padding: 16px 0;
+  line-height: 1.4;
+}
+.bs .guide summary:after {
+  color: #1a3fb9;
+}
+.bs .guide strong {
+  font-size: 14px;
+  color: #1a3fb9;
+}
+.bs .guide p {
+  font-size: 15px;
+  line-height: 1.55;
+  margin: 5px 0 17px;
+  max-width: 66ch;
+}
+.bs .guide div {
+  padding: 4px 0;
+}
+.bs .guide summary:hover {
+  color: #1a3fb9;
+}
+.bs .contract .guide {
+  max-width: 80ch;
+}
+.bs .service:has(.guide[open]),
+.bs .scope:has(.guide[open]) {
+  align-self: start;
+}
+.bs .numbers {
+  @apply flex flex-col;
+  gap: 4px;
+}
+.bs .numbers .dial {
+  @apply block;
+  white-space: nowrap;
+  padding: 4px 0;
+}
+.bs .paper .numbers {
+  margin-bottom: 20px;
+}
+.bs .paper .numbers .dial {
+  color: #1a3fb9;
+  font-size: 18px;
+  padding: 10px 0;
+  width: fit-content;
+}
+.bs .numbers a:hover {
+  text-decoration: underline;
+}
+@container (max-width:700px) {
+  .bs header.row {
+    @apply flex-wrap gap-3;
+  }
+  .bs header .numbers,
+  .bs footer .numbers {
+    @apply w-full flex-wrap justify-between;
+    order: 3;
+    flex-direction: row;
+    border-top: 1px solid #45516c;
+    padding-top: 10px;
+  }
+  .bs .numbers .dial {
+    font-size: clamp(12px, 3.5cqw, 15px);
+    padding: 8px 0;
+  }
+}
+.bs .extras {
+  border-top: 1px solid #c4c7d0;
+  margin-top: 56px;
+  padding-top: 48px;
+}
+.bs .extras .service {
+  padding: 24px;
+  background: white;
+  border-radius: 10px;
+}
+.bs .extras h3 {
+  font-size: 23px;
+  line-height: 1.15;
+}
+.bs .extras .cards {
+  align-items: stretch;
+}
+.bs .extras .service button {
+  @apply text-left;
+}
+
+.bs .directory .expandAll {
+  @apply hidden;
+}
+@container (max-width:759px) {
+  .bs .directory:not(.expanded) > button:nth-child(n + 9):not(.expandAll),
+  .bs .directory:not(.expanded) > h4 {
+    @apply hidden;
+  }
+  .bs .directory button.expandAll {
+    @apply block text-center;
+    color: #1a3fb9;
+    background: #f0f3ff;
+  }
+}
+.bs .switcher {
+  @apply inline-flex;
+  padding: 4px;
+  background: #f0f3ff;
+  border-radius: 9px;
+  margin-bottom: 26px;
+}
+.bs .switcher button {
+  padding: 12px 24px;
+  font-size: 15px;
+  border-radius: 6px;
+}
+.bs .switcher button[aria-pressed="true"] {
+  @apply bg-royal;
+  color: white;
+}
+.bs .finder {
+  @apply grid items-start;
+  grid-template-columns: 44% 52%;
+  gap: 4%;
+}
+.bs .directory button {
+  @apply grid items-center text-left w-full;
+  grid-template-columns: 26px 1fr 20px;
+  gap: 10px;
+  padding: 16px 12px;
+  border-top: 1px solid #c4c7d0;
+  font-size: clamp(15px, 1.43cqw, 21px);
+  letter-spacing: -0.025em;
+}
+.bs .directory button span {
+  font: 12px monospace;
+  color: #45516c;
+}
+.bs .directory button b {
+  color: #1a3fb9;
+}
+.bs .directory button:hover {
+  @apply text-royal;
+  background: #f0f3ff;
+}
+.bs .directory button[aria-pressed="true"] {
+  @apply bg-royal;
+  color: white;
+  border-radius: 5px;
+}
+.bs .directory button[aria-pressed="true"] :is(span, b) {
+  color: #faefd9;
+}
+.bs .directory h4 {
+  margin: 28px 0 14px;
+  font: 600 13px monospace;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.bs .focusCard {
+  @apply overflow-hidden sticky;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 14px 44px #17293612;
+  top: 14px;
+  scroll-margin-top: 14px;
+}
+.bs .inside {
+  padding: clamp(20px, 2.6cqw, 40px);
+}
+.bs .inside h3 {
+  font-size: clamp(26px, 2.8cqw, 42px);
+  letter-spacing: -0.045em;
+}
+.bs .inside small {
+  margin-bottom: 14px;
+}
+.bs .inside p {
+  margin: 14px 0 20px;
+  font-size: 16px;
+}
+.bs .inside ul {
+  padding-left: 18px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.bs .inside li::marker {
+  color: #1a3fb9;
+}
+.bs .symbol {
+  @apply grid;
+  height: 160px;
+  place-items: center;
+  background: repeating-radial-gradient(
+    circle at center,
+    #1739ad 0 1px,
+    #2146c7 2px 24px
+  );
+  color: #faefd9;
+}
+.bs .symbol svg {
+  width: 72px;
+  height: 72px;
+  stroke-width: 1.2;
+}
+.bs .tray {
+  @apply flex justify-between;
+  background: #1739ad;
+  color: white;
+  padding: 20px;
+  font-size: 14px;
+}
+.bs .selected button {
+  @apply block text-left;
+  padding: 9px 0;
+  color: #1a3fb9;
+}
+.bs .inside .actions {
+  gap: 14px;
+}
+.bs .inside .actions button:last-child {
+  padding: 10px 0;
+}
+.bs .backList {
+  @apply hidden;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bs .focusIn {
+    animation: bsReveal 0.32s ease-out;
+  }
+  @keyframes bsReveal {
+    from {
+      opacity: 0.4;
+      transform: translateY(9px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+@container (max-width:759px) {
+  .bs .finder {
+    @apply flex flex-col;
+    gap: 22px;
+  }
+  .bs .directory,
+  .bs .focusCard {
+    @apply w-full;
+    position: static;
+  }
+  .bs .directory {
+    max-height: none;
+  }
+  .bs .directory button {
+    padding: 14px 8px;
+  }
+  .bs .backList {
+    @apply block w-full;
+    padding: 14px;
+    background: #f0f3ff;
+    font-size: 14px;
+  }
+  .bs .switcher button {
+    padding: 12px 18px;
+  }
+}
+
+.bs .sample {
+  @apply w-full;
+  aspect-ratio: 1.5;
+  background-size: 104% 312%;
+  background-repeat: no-repeat;
+}
+.bs .scene input {
+  @apply absolute w-full h-full;
+  inset: 0;
+  opacity: 0;
+  cursor: ew-resize;
+  margin: 0;
+  padding: 0;
+}
+.bs .scene:focus-within {
+  outline: 3px solid #faefd9;
+  outline-offset: -4px;
+}
+.bs .divider {
+  @apply absolute;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #faefd9;
+}
+.bs .divider b {
+  @apply absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: #faefd9;
+  color: #111;
+  padding: 9px;
+  border-radius: 50%;
+}
+.bs .caption {
+  @apply absolute;
+  bottom: 10px;
+  left: 10px;
+  background: #10181edb;
+  color: #fff;
+  padding: 6px;
+  font: 10px monospace;
+  pointer-events: none;
+}
+.bs .actions .dial {
+  @apply inline-flex items-center gap-2;
+}
+.bs .mail {
+  @apply inline-flex;
+  text-decoration: none;
+}
+
+.bs .duct3 {
+  background: radial-gradient(ellipse, #5071e8, transparent 72%);
+  color: #faefd9;
+}
+.bs .duct3 .row {
+  @apply justify-center gap-3;
+  font: 12px monospace;
+  letter-spacing: 1px;
+}
+.bs .duct3 button {
+  padding: 12px;
+  font-size: 16px;
+}
+.bs .duct3 button:hover {
+  color: #fff;
+}
+.bs .paper button:hover {
+  color: #123096;
+}
+.bs .paper .directory button[aria-pressed="true"] {
+  color: #fff6e7;
+}
+.bs .paper .directory button[aria-pressed="true"] :is(span, b) {
+  color: #faefd9;
+}
+.bs .paper .switcher button[aria-pressed="true"],
+.bs .tray button:hover {
+  color: #fff6e7;
+}
+.bs .paper .cta:hover {
+  @apply text-royal;
+  background: #d9e3ff;
+}
+.bs .focusCard,
+.bs .paper :is(input, textarea, select) {
+  background: #fffcf6;
+}
+.bs .paper small:before {
+  @apply bg-royal;
+}
+.bs .paper .tray button:hover {
+  color: #fff;
+}
+.bs .duct3 svg:focus-visible {
+  outline: 2px solid #faefd9;
+}
+
+.bs header,
+.bs article,
+.bs .metrics,
+.bs .demo,
+.bs header .numbers,
+.bs footer .numbers {
+  border-color: #ffffff52;
+}
+.bs .paper {
+  @apply text-navy;
+  --o: #2146c7;
+}
+.bs .paper h2,
+.bs .paper h3 {
+  color: #193baf;
+}
+.bs .paper .cta {
+  @apply bg-royal;
+  color: #fffaf0;
+}
+.bs .paper .cta:hover {
+  background: #153398;
+  color: white;
+}
+.bs .paper .switcher,
+.bs .paper .backList,
+.bs .paper .directory button.expandAll {
+  background: #eee4d2;
+  color: #193baf;
+}
+.bs .paper .directory button:hover {
+  background: #dfe7ff;
+  color: #193baf;
+}
+.bs .paper .directory button[aria-pressed="true"] {
+  @apply bg-royal;
+  color: #fff;
+}
+.bs .paper .numbers .dial {
+  color: #193baf;
+}
+.bs .paper .tray {
+  @apply text-cream;
+  background: #1739ad;
+}
+.bs .paper .symbol {
+  background: repeating-radial-gradient(
+    circle,
+    #355ad7 0 1px,
+    #1b3fb9 2px 24px
+  );
+}
+.bs .cta:hover {
+  background: white;
+  color: #1739ad;
+}
+.bs .tools button:hover,
+.bs nav button:hover,
+.bs .duct3 button:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.bs a.logo,
+.bs nav a,
+.bs a.cta,
+.bs .serviceIntro a,
+.bs .feature,
+.bs .allLink {
+  text-decoration: none;
+}
+.bs a.logo,
+.bs nav a,
+.bs .serviceIntro a {
+  @apply font-semibold;
+  color: inherit;
+}
+.bs nav a:hover,
+.bs nav a[aria-current],
+.bs .allLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.bs .serviceIntro {
+  padding-block: 60px;
+}
+.bs .serviceIntro h1 {
+  font-size: min(6.5cqw, 96px);
+}
+.bs .featured .row {
+  @apply flex-wrap;
+}
+.bs .allLink {
+  @apply font-bold;
+  color: #193baf;
+  border-bottom: 2px solid;
+  padding-bottom: 6px;
+}
+.bs .highlights {
+  @apply grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 36px;
+}
+.bs .feature {
+  @apply bg-ivory rounded-xl overflow-hidden;
+  color: #193baf;
+  transition: transform 0.25s;
+}
+.bs .feature:hover {
+  transform: translateY(-5px);
+}
+.bs .feature > div:last-child {
+  @apply flex items-center justify-between gap-2;
+  padding: 18px 14px;
+}
+.bs .feature h3 {
+  font-size: clamp(18px, 1.65cqw, 26px);
+  letter-spacing: -0.04em;
+}
+.bs .feature b {
+  font-size: 22px;
+}
+.bs .feature:hover h3 {
+  text-decoration: underline;
+}
+.bs .featured .photo {
+  @apply w-full;
+  aspect-ratio: 1.5;
+}
+.bs .focusCard {
+  scroll-margin-top: 18px;
+}
+@container (max-width:1000px) {
+  .bs .highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@container (max-width:700px) {
+  .bs .highlights {
+    @apply gap-3;
+    margin-top: 24px;
+  }
+  .bs .feature > div:last-child {
+    padding: 12px 10px;
+  }
+  .bs .feature h3 {
+    font-size: 16px;
+  }
+  .bs .feature b {
+    font-size: 16px;
+  }
+  .bs .serviceIntro h1 {
+    font-size: 11cqw;
+  }
+}
